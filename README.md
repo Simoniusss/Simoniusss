@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="assets/profile.jpg" alt="Simonius" width="140" style="border-radius: 50%;">
+</div>
+
 # Hi, I'm Simonius
 
 I build small tools for the terminal and clean, simple websites.
@@ -17,3 +21,7 @@ I'm interested in science, and I like software that does one thing well.
 ## Blog
 
 I write at [artifex-codicus.vercel.app](https://artifex-codicus.vercel.app).
+
+## Portfolio
+
+[simoniusss.github.io](https://simoniusss.github.io)
